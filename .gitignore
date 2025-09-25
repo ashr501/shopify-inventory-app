@@ -1,0 +1,28 @@
+# Created by the GitHub Copilot
+
+# Node modules
+node_modules/
+
+# Next.js build output
+.next/
+
+# Output directory
+out/
+
+# Log files
+*.log
+
+# Environment variables
+.env
+
+# macOS specific files
+.DS_Store
+
+# Vercel
+.vercel/
+
+# VS Code settings
+.vscode/
+
+# IntelliJ IDEA files
+.idea/
